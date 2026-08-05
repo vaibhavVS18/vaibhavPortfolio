@@ -91,7 +91,11 @@ const Hero = () => {
                 className="z-10"
               >
                 <button className="relative z-10 flex items-center gap-2 px-8 py-2.5 bg-white/20 hover:bg-white/30 border border-white/30 text-white rounded-lg text-sm font-medium transition-all duration-300 hover:scale-105 shadow-lg cursor-pointer">
-                  <FaLinkedin className="text-xl" />
+                  <span className="relative inline-flex">
+                    {/* White fill behind the icon so the knocked-out "in" reads white */}
+                    <span className="pointer-events-none absolute inset-[7%] rounded-[15%] bg-white" />
+                    <FaLinkedin className="relative text-2xl text-[#0A66C2]" />
+                  </span>
                   View Profile
                 </button>
               </a>
