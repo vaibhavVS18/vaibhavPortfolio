@@ -5,6 +5,7 @@ import Footer from "./components/Footer";
 import Home from "./pages/Home";
 import "./index.css";
 import JustScan from "./pages/JustScan";
+import AllProjects from "./pages/AllProjects";
 
 function App() {
   return (
@@ -21,6 +22,7 @@ function App() {
           {/* Routing */}
           <Routes>
             <Route path="/" element={<Home />} />
+            <Route path="/projects" element={<AllProjects />} />
             <Route path="/justScan" element={<JustScan />} />
 
           </Routes>

@@ -1,7 +1,6 @@
-import React from "react";
+import React, { useState } from "react";
 import { HERO_CONTENT } from "../constants";
 import { motion } from "framer-motion";
-import profileImage from "../assets/profile.jpeg";
 import { FaLinkedin } from "react-icons/fa";
 import { FiExternalLink } from "react-icons/fi";
 
@@ -35,6 +34,9 @@ const childVariants = {
 };
 
 const Hero = () => {
+  // Collapsed on small screens only; always fully visible from lg up
+  const [expanded, setExpanded] = useState(false);
+
   return (
     <div className="pb-4 lg:mb-20">
       {/* hero div */}
@@ -64,7 +66,7 @@ const Hero = () => {
               />
 
               <img
-                src={profileImage}
+                src="/profilePhoto.jpg"
                 alt="Profile"
                 className="w-36 h-36 rounded-full border-3 border-white/40 mb-6 object-cover object-top shadow-2xl"
               />
@@ -74,11 +76,11 @@ const Hero = () => {
               </h3>
 
               <p className="text-white/80 text-base mb-4 font-medium">
-                Prefinal Year Student @ IIIT Una, ECE | Full Stack Developer @YesCity , @SatviSolutions | proficient in solving DSA problems in C++
+                SDE (FullStack Development) @SatviSolutions, @YesCity | Final Year Student @IIIT Una | Proficient in DSA (C++) | AI & RAG Systems
               </p>
 
               <p className="text-white/60 text-sm mb-6 leading-relaxed max-w-xs">
-                Passionate about building scalable web applications and solving
+                Passionate about building scalable applications and solving
                 complex problems through efficient code.
               </p>
 
@@ -117,14 +119,25 @@ const Hero = () => {
                         text-center text-lg sm:text-xl md:text-2xl lg:text-3xl 
                         tracking-tight text-transparent"
             >
-              C++ / DSA Enthusiast • Full Stack Developer
+              SDE (FullStack Development) • AI / RAG Systems
             </motion.span>
 
             <motion.p
               variants={childVariants}
-              className="my-2 max-w-lg py-5 text-xl leading-relaxed tracking-tighter"
+              className={`mt-2 max-w-lg xl:max-w-xl 2xl:max-w-2xl pt-5 text-xl leading-relaxed tracking-tighter lg:mb-2 lg:pb-5 lg:line-clamp-none ${expanded ? "" : "line-clamp-6"
+                }`}
               dangerouslySetInnerHTML={{ __html: HERO_CONTENT }}
             />
+
+            <motion.button
+              variants={childVariants}
+              onClick={() => setExpanded(!expanded)}
+              aria-expanded={expanded}
+              className="mt-2 mb-5 text-sm font-medium text-blue-400 hover:text-blue-300 lg:hidden cursor-pointer"
+            >
+              {expanded ? "Show less" : "Show more"}
+            </motion.button>
+
             <motion.a
               variants={childVariants}
               href="https://drive.google.com/file/d/1__NiMSOqF42goAtK0Aow6pvosa6qSZXJ/view?usp=drive_link"

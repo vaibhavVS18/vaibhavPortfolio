@@ -8,7 +8,7 @@ import satviLogo from "../assets/projects/satvi.png"
 import fixMyLocalityLogo from "../assets/projects/fix_my_locality.png"
 
 // Hero section about you
-export const HERO_CONTENT = `I’m Vaibhav Sharma, a Full Stack Developer and proficient in solving DSA problems in C++. I am currently <span class="text-blue-200 tracking-tight font-medium">working as a stipend-based Full Stack Intern at Satvi Solutions and serving as the Tech Team Lead at YesCity</span>, where I manage production builds and review code contributions from other interns. Specializing in the MERN stack, Next.js, and Python (FastAPI), I combine a strong algorithmic foundation in <span class="text-blue-200 tracking-tight font-medium">DSA (1000+ problems solved)</span> with a product-first mindset to build high-performance applications—from real-time collaboration platforms to smart entry systems—seamlessly blending efficiency with user experience.`;
+export const HERO_CONTENT = `I am Vaibhav Sharma, a Software Engineer & Full Stack Developer, also proficient in solving DSA problems in C++. I am currently working as an <span class="text-blue-200 tracking-tight font-medium">SDE (Full Stack) Intern at @Satvi Solutions</span>, building a new project called ClapScore with Hybrid GraphRAG pipelines, Next.js, PostgreSQL, and LLM embeddings. I have also worked at <span class="text-blue-200 tracking-tight font-medium">@YesCity as FullStack Developer & Tech Lead</span>, where I managed production builds and reviewed code contributions from other interns. I combine a strong algorithmic foundation in <span class="text-blue-200 tracking-tight font-medium">DSA (1500+ problems solved)</span> with a product-first mindset to build high-performance AI / RAG integrated web applications—from real-time collaboration platforms to smart GraphRAG-based LLM applications.`;
 
 //    //  work experiences 
 // export const EXPERIENCES = [
@@ -44,52 +44,62 @@ export const HERO_CONTENT = `I’m Vaibhav Sharma, a Full Stack Developer and pr
 export const EXPERIENCES = [
 
   {
-    title: "YesCity – Travel Assistance Platform",
-    year: "Jul - Dec 2025 (5 months)",
-    image: yesLogo,
-    role: "FullStack Intern → Now Leading Tech Team",
-    company: "YesCity",
-    description: `• Initially started as an Intern, and now working as Tech Team Lead, reviewing PRs, merging other interns' code, and handling generation of production build of YesCity.
-• Built the platform using Next.js 13+ App Router and MongoDB to help users discover city-specific activities and accommodations.
-• Implemented secure authentication with Firebase (OTP-based login), JWT, and session cookies.
-• Integrated a RAG-based AI chatbot and real-time messaging features (Connect & BuddyConnect) using Pusher.
-• Developed an internal Analytics Dashboard to track user engagement interactions and support data-driven marketing decisions.`,
-    technologies: [
-      "Next.js",
-      "MongoDB",
-      "Firebase",
-      "Cloudinary",
-      "JWT",
-      "Cookies",
-      "Pusher",
-      "React",
-      "Tailwind CSS"
-    ],
-    link: "https://yescity.in", // update with actual URL if hosted
-    certificate: "https://drive.google.com/file/d/1bYx8FIvP1ls3U2XDInoBc8UHlIb3Zbi-/view?usp=sharing"
-  },
-  {
-    title: "Satvi Solutions - Product Ratings & Comparison Platform",
-    year: "Dec 2025 - Present",
+    title: "Satvi Solutions – (GraphRAG, LLM-based ClapScore for ratings & comparison)",
+    year: "Jan 2026 - Present (6+ months)",
     image: satviLogo,
-    role: "Full Stack Development Intern",
+    role: "SDE (Full Stack Development) Intern",
     company: "Satvi Solutions",
-    description: `• Joining as a Full Stack Developer intern at SatviSoultions based in the USA, focusing on product ratings and comparisons using a Clapscore-based model.
-• Implementing Amazon PA or Creators API and Google Shopping reviews integration to aggregate and display product ratings.
-• Developing data scraping solutions for fetching product reviews from allowed platforms.
-• Building the frontend using React, Tailwind CSS, and Nodemailer, and developing the backend using FastAPI (Python).`,
+    description: `• Architected a Hybrid GraphRAG pipeline with a Neo4j knowledge graph modeling 1K+ subcategory nodes and edges for ClapScore, an entity intelligence and comparison platform.
+• Implemented a RAG retrieval pipeline with LLM embeddings and OpenSearch, cutting response times from 16s to ~1–3s.
+• Modeled cross-entity graph relationships in Neo4j using LLM embeddings for semantic subcategory clustering.
+• Deployed via Docker on Azure, using PostgreSQL for storage and Redis for low-latency caching.
+• Built 20+ REST API routes with a FastAPI (Python) backend, and the frontend with Next.js and Tailwind CSS.
+• Implemented OTP authentication with Google OAuth and Microsoft OAuth for secure sign-in.`,
     technologies: [
-      "React",
-      "Tailwind CSS",
+      "GraphRAG",
+      "Neo4j",
+      "OpenSearch",
+      "LLM Embeddings",
       "FastAPI",
       "Python",
-      "Nodemailer",
-      "Amazon PA / Creators API",
-      "Google Shopping API"
+      "Next.js",
+      "PostgreSQL",
+      "Redis",
+      "Docker",
+      "Azure",
+      "Tailwind CSS"
     ],
     link: "https://satvisolutions.com",
     certificate: "",
     offerLetter: "https://drive.google.com/file/d/1Y0i2qmKDYhvP0qWPAr12MikBqfbK0kZC/view?usp=sharing"
+  },
+  {
+    title: "YesCity – Travel Assistance Platform",
+    year: "Jul - Dec 2025 (6 months)",
+    image: yesLogo,
+    role: "FullStack Developer → Tech Lead",
+    company: "YesCity",
+    description: `• Integrated a RAG-based AI chatbot that improved personalized response accuracy by ~40%.
+• Promoted from FullStack Developer to Tech Lead within 3 months — reviewed PRs, merged other interns' code, and handled production builds.
+• Architected a scalable RESTful backend with Next.js 13+ App Router, MongoDB, Redis, and Cloudinary.
+• Implemented secure authentication with Firebase OTP login, JWT session cookies, and Google OAuth.
+• Led end-to-end development of the travel platform, serving 1500+ users across 30+ cities.
+• Developed real-time group chat (Connect) and P2P BuddyConnect messaging using Pusher WebSockets.
+• Built an internal Analytics Dashboard to track user engagement and support data-driven marketing decisions.`,
+    technologies: [
+      "RAG Chatbot",
+      "Next.js 13+",
+      "Pusher WebSockets",
+      "MongoDB",
+      "Redis",
+      "Firebase Auth",
+      "Google OAuth",
+      "Cloudinary",
+      "JWT",
+      "Tailwind CSS"
+    ],
+    link: "https://yescity.in", // update with actual URL if hosted
+    certificate: "https://drive.google.com/file/d/1bYx8FIvP1ls3U2XDInoBc8UHlIb3Zbi-/view?usp=sharing"
   }
 
 ];

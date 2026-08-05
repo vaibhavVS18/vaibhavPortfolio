@@ -1,16 +1,27 @@
 import React from "react";
 import { RiReactjsLine, RiTailwindCssFill } from "react-icons/ri";
-import { TbBrandNextjs, TbBrandMongodb } from "react-icons/tb";
-import { FaNodeJs, FaJava, FaHtml5, FaCss3Alt, FaGitAlt } from "react-icons/fa";
+import { TbBrandNextjs, TbBrandMongodb, TbTopologyStar3, TbBrain } from "react-icons/tb";
+import { FaNodeJs, FaJava, FaGitAlt, FaStar } from "react-icons/fa";
+import { VscAzure } from "react-icons/vsc";
 import {
   SiFirebase,
   SiJavascript,
+  SiTypescript,
+  SiPython,
   SiExpress,
-  SiVite,
-  SiPostman,
-  SiNpm,
+  SiFastapi,
+  SiSocketdotio,
+  SiLangchain,
+  SiOpenai,
+  SiNeo4J,
+  SiOpensearch,
+  SiPostgresql,
+  SiRedis,
+  SiDocker,
+  SiAmazonwebservices,
   SiCplusplus,
   SiLeetcode,
+  SiCodechef,
   SiCodingninjas
 } from "react-icons/si";
 import { motion } from "framer-motion";
@@ -32,20 +43,41 @@ const iconVariants = (duration, delay = 0) => ({
 
 const Technology = () => {
   const techStack = [
-    { name: "React", icon: <RiReactjsLine className="text-5xl md:text-7xl text-cyan-400" /> },
+    // Languages
+    { name: "C++", icon: <SiCplusplus className="text-5xl md:text-7xl text-blue-400" /> },
+    { name: "Python", icon: <SiPython className="text-5xl md:text-7xl text-yellow-300" /> },
+    { name: "JavaScript", icon: <SiJavascript className="text-5xl md:text-7xl text-yellow-300" /> },
+    { name: "TypeScript", icon: <SiTypescript className="text-5xl md:text-7xl text-blue-500" /> },
+    { name: "Java", icon: <FaJava className="text-5xl md:text-7xl text-red-500" /> },
+
+    // Core specialization — AI / RAG + primary framework
+    { name: "LLM Embeddings", icon: <TbBrain className="text-5xl md:text-7xl text-pink-400" /> },
+    { name: "GraphRAG", icon: <TbTopologyStar3 className="text-5xl md:text-7xl text-violet-400" /> },
     { name: "Next.js", icon: <TbBrandNextjs className="text-5xl md:text-7xl text-white" /> },
-    { name: "TailwindCSS", icon: <RiTailwindCssFill className="text-5xl md:text-7xl text-sky-400" /> },
+    { name: "Neo4j", icon: <SiNeo4J className="text-5xl md:text-7xl text-sky-500" /> },
+    { name: "OpenSearch", icon: <SiOpensearch className="text-5xl md:text-7xl text-cyan-400" /> },
+    { name: "LangChain", icon: <SiLangchain className="text-5xl md:text-7xl text-emerald-400" /> },
+    { name: "OpenAI", icon: <SiOpenai className="text-5xl md:text-7xl text-gray-100" /> },
+
+    // Databases & Storage
+    { name: "MongoDB", icon: <TbBrandMongodb className="text-5xl md:text-7xl text-green-600" /> },
+    { name: "PostgreSQL", icon: <SiPostgresql className="text-5xl md:text-7xl text-sky-600" /> },
+    { name: "Redis", icon: <SiRedis className="text-5xl md:text-7xl text-red-500" /> },
+    { name: "Firebase", icon: <SiFirebase className="text-5xl md:text-7xl text-yellow-400" /> },
+
+    // Frameworks & Backend
+    { name: "React", icon: <RiReactjsLine className="text-5xl md:text-7xl text-cyan-400" /> },
+    { name: "FastAPI", icon: <SiFastapi className="text-5xl md:text-7xl text-teal-400" /> },
     { name: "Node.js", icon: <FaNodeJs className="text-5xl md:text-7xl text-green-500" /> },
     { name: "Express.js", icon: <SiExpress className="text-5xl md:text-7xl text-gray-300" /> },
-    { name: "MongoDB", icon: <TbBrandMongodb className="text-5xl md:text-7xl text-green-600" /> },
-    { name: "Firebase", icon: <SiFirebase className="text-5xl md:text-7xl text-yellow-400" /> },
-    { name: "JavaScript", icon: <SiJavascript className="text-5xl md:text-7xl text-yellow-300" /> },
-    { name: "HTML5", icon: <FaHtml5 className="text-5xl md:text-7xl text-orange-500" /> },
-    { name: "CSS3", icon: <FaCss3Alt className="text-5xl md:text-7xl text-blue-500" /> },
-    { name: "Vite", icon: <SiVite className="text-5xl md:text-7xl text-purple-500" /> },
-    { name: "NPM", icon: <SiNpm className="text-5xl md:text-7xl text-red-600" /> },
+    { name: "Socket.io", icon: <SiSocketdotio className="text-5xl md:text-7xl text-gray-200" /> },
+    { name: "TailwindCSS", icon: <RiTailwindCssFill className="text-5xl md:text-7xl text-sky-400" /> },
+
+    // Cloud & DevOps
     { name: "Git", icon: <FaGitAlt className="text-5xl md:text-7xl text-orange-600" /> },
-    { name: "Postman", icon: <SiPostman className="text-5xl md:text-7xl text-orange-400" /> },
+    { name: "Docker", icon: <SiDocker className="text-5xl md:text-7xl text-blue-400" /> },
+    { name: "Azure", icon: <VscAzure className="text-5xl md:text-7xl text-sky-500" /> },
+    { name: "AWS", icon: <SiAmazonwebservices className="text-5xl md:text-7xl text-orange-400" /> },
   ];
 
   return (
@@ -73,8 +105,9 @@ const Technology = () => {
         </div>
 
         <p className="max-w-3xl text-sm sm:text-base text-gray-400 mb-4">
-          • <span className="text-gray-200 font-medium">700+ Problems Solved</span> on <span className="text-yellow-400 font-medium">LeetCode</span>
-          <br />• <span className="text-gray-200 font-medium">Level 7 (200+ Problems Solved in 2024)</span> on <span className="text-yellow-400 font-medium">Coding Ninjas Platform</span>
+          • <span className="text-gray-200 font-medium">1500+ DSA Problems Solved in C++</span> across <span className="text-yellow-400 font-medium">LeetCode</span>, <span className="text-yellow-400 font-medium">CodeChef</span> & Coding Ninjas
+          <br />• <span className="text-gray-200 font-medium">2 <FaStar className="inline-block align-[-0.125em] text-yellow-400" /> Coder</span> on <span className="text-yellow-400 font-medium">CodeChef</span> Contests
+          <br />• <span className="text-gray-200 font-medium">Level 7 (200+ Problems Solved in 2024)</span> on <span className="text-yellow-400 font-medium">Coding Ninjas</span> Platform
           <br />• Strong understanding of <span className="text-gray-200">Arrays, Linked Lists, Trees, Graphs, Dynamic Programming, and STL</span>
         </p>
 
@@ -88,6 +121,18 @@ const Technology = () => {
             <SiLeetcode className="text-2xl text-orange-400 group-hover:scale-110 transition-transform" />
             <span className="text-sm font-medium text-stone-300 group-hover:text-purple-400">
               View LeetCode Profile
+            </span>
+          </a>
+
+          <a
+            href="https://www.codechef.com/users/vaibhav1818"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center gap-2 px-4 py-2 border border-stone-500 rounded-full hover:bg-stone-800 hover:border-purple-400 transition-all duration-300 group"
+          >
+            <SiCodechef className="text-2xl text-amber-600 group-hover:scale-110 transition-transform" />
+            <span className="text-sm font-medium text-stone-300 group-hover:text-purple-400">
+              View CodeChef Profile
             </span>
           </a>
 
