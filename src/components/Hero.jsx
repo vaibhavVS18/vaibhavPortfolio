@@ -38,7 +38,7 @@ const Hero = () => {
   const [expanded, setExpanded] = useState(false);
 
   return (
-    <div className="pb-4 lg:mb-20">
+    <div className="pb-4 lg:mb-8">
       {/* hero div */}
       <div className="flex flex-wrap lg:flex-row-reverse">
         <div className="w-full lg:w-1/2">

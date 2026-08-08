@@ -3,6 +3,7 @@ import { useNavigate, useLocation } from "react-router-dom";
 import { motion, AnimatePresence } from "framer-motion";
 import { FaGithub, FaInstagram, FaLinkedin } from "react-icons/fa";
 import { SiLeetcode } from "react-icons/si";
+import { MdEmail } from "react-icons/md";
 import { FiMenu, FiX } from "react-icons/fi";
 import logo from "../assets/logo.png";
 // import { Link } from 'react-router-dom';
@@ -107,6 +108,15 @@ const Header = () => {
       {/* Right side: social icons + mobile menu toggle */}
       <div className="flex items-center">
         <div className="m-4 flex items-center justify-center gap-4 text-2xl text-gray-300">
+          <a
+            href="mailto:vaibhav.iiituna1111@gmail.com"
+            title="Email me"
+            aria-label="Email"
+            className="text-[1.6rem] transition-all duration-300 hover:scale-110 hover:text-purple-400"
+          >
+            <MdEmail />
+          </a>
+
           <a
             href="https://www.linkedin.com/in/vaibhav-sharma-90619a291/"
             title="Linkedin"

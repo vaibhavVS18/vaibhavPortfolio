@@ -2,6 +2,8 @@ import React, { useRef, useState, useEffect } from "react";
 import emailjs from "emailjs-com";
 import { motion, AnimatePresence } from "framer-motion";
 import { FiCheckCircle, FiAlertCircle, FiX, FiSend, FiLoader } from "react-icons/fi";
+import { FaLinkedin } from "react-icons/fa";
+import { MdEmail } from "react-icons/md";
 
 const Contact = () => {
     const form = useRef();
@@ -96,6 +98,47 @@ const Contact = () => {
                         )}
                     </motion.button>
                 </motion.form>
+
+                {/* Direct contact options */}
+                <motion.div
+                    className="mt-4 flex flex-col items-center gap-5"
+                    initial={{ opacity: 0, y: 20 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: false, amount: 0.3 }}
+                    transition={{ duration: 0.8, delay: 0.2 }}
+                >
+                    <div className="flex w-full max-w-sm items-center gap-3">
+                        <div className="h-px flex-1 bg-stone-700" />
+                        <span className="text-xs uppercase tracking-wider text-stone-500">
+                            or reach me directly
+                        </span>
+                        <div className="h-px flex-1 bg-stone-700" />
+                    </div>
+
+                    <div className="flex flex-wrap items-center justify-center gap-4">
+                        <a
+                            href="mailto:vaibhav.iiituna1111@gmail.com"
+                            className="flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-5 py-2.5 text-sm font-medium text-white shadow-lg transition-all duration-300 hover:scale-105 hover:bg-white/20"
+                        >
+                            <MdEmail className="text-xl text-purple-300" />
+                            vaibhav.iiituna1111@gmail.com
+                        </a>
+
+                        <a
+                            href="https://www.linkedin.com/in/vaibhav-sharma-90619a291/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-5 py-2.5 text-sm font-medium text-white shadow-lg transition-all duration-300 hover:scale-105 hover:bg-white/20"
+                        >
+                            <span className="relative inline-flex">
+                                {/* White fill behind the icon so the knocked-out "in" reads white */}
+                                <span className="pointer-events-none absolute inset-[7%] rounded-[15%] bg-white" />
+                                <FaLinkedin className="relative text-xl text-[#0A66C2]" />
+                            </span>
+                            LinkedIn
+                        </a>
+                    </div>
+                </motion.div>
             </motion.div>
 
             <StatusModal status={status} onClose={() => setStatus(null)} />
