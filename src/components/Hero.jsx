@@ -115,7 +115,7 @@ const Hero = () => {
               variants={childVariants}
               className="pb-2 text-4xl tracking-tighter lg:text-8xl"
             >
-              Vaibhav sharma
+              Vaibhav Sharma
             </motion.h1>
             <motion.span
               variants={childVariants}

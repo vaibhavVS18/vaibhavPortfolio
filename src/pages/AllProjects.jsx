@@ -4,9 +4,17 @@ import { PROJECTS } from "../constants/index";
 import { FiArrowLeft } from "react-icons/fi";
 import { motion } from "framer-motion";
 import ProjectCard from "../components/ProjectCard";
+import useSeo from "../hooks/useSeo";
 
 const AllProjects = () => {
   const { pathname } = useLocation();
+
+  useSeo({
+    title: "Projects | Vaibhav Sharma — Full Stack & AI Developer",
+    description:
+      "Full stack and AI projects by Vaibhav Sharma — JustScan (Tesseract OCR entry management), CodChat (real-time collaboration), TrueSeller (MERN marketplace) and Fix My Locality.",
+    path: "/projects",
+  });
 
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: "smooth" });

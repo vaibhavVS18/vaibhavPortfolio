@@ -1,11 +1,20 @@
 import React ,{useEffect} from "react";
 import { PROJECTS } from "../constants/index";
 import { useLocation } from "react-router-dom";
+import useSeo from "../hooks/useSeo";
 
 const JustScan = () => {
     const project = PROJECTS.find((p) => p.title.includes("JustScan"));
 
     const { pathname } = useLocation();
+
+    // Called before the early return below so hook order stays stable
+    useSeo({
+        title: "JustScan – Smart Entry Management System | Vaibhav Sharma",
+        description:
+            "JustScan by Vaibhav Sharma — a MERN + Tesseract OCR entry management system replacing handwritten logs with ~93% accuracy on 500+ daily entries, with OpenAI ID parsing and a role-based admin dashboard.",
+        path: "/justScan",
+    });
 
     useEffect(() => {
         window.scrollTo({
