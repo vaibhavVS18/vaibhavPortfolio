@@ -119,8 +119,8 @@ const Hero = () => {
             </motion.h1>
             <motion.span
               variants={childVariants}
-              className="bg-gradient-to-r from-blue-400 via-indigo-500 to-purple-500 bg-clip-text 
-                        text-center text-lg sm:text-xl md:text-2xl lg:text-3xl 
+              className="bg-gradient-to-r from-blue-400 via-indigo-500 to-purple-500 bg-clip-text
+                        text-center lg:text-left text-lg sm:text-xl md:text-2xl lg:text-3xl
                         tracking-tight text-transparent"
             >
               SDE (FullStack Development) • AI / RAG Systems
