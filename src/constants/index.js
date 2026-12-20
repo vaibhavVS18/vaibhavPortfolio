@@ -95,8 +95,7 @@ export const EXPERIENCES = [
       "Tailwind CSS"
     ],
     link: "https://satvisolutions.com",
-    certificate: "",
-    offerLetter: "https://drive.google.com/file/d/1Y0i2qmKDYhvP0qWPAr12MikBqfbK0kZC/view?usp=sharing"
+    certificate: ""
   },
   {
     title: "YesCity – Travel Assistance Platform",
@@ -124,6 +123,7 @@ export const EXPERIENCES = [
       "Tailwind CSS"
     ],
     link: "https://www.linkedin.com/company/yes-city-ltd/posts/",
+    showWebsiteLink: false,
     certificate: "https://drive.google.com/file/d/1bYx8FIvP1ls3U2XDInoBc8UHlIb3Zbi-/view?usp=sharing"
   }
 

@@ -102,7 +102,7 @@ const Experience = () => {
                   </div>
                 )}
 
-                {exp.link && (
+                {exp.link && exp.showWebsiteLink !== false && (
                   <div className="flex gap-1 items-center justify-center">
                     <FiExternalLink />
                     <a
