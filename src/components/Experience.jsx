@@ -29,14 +29,22 @@ const Experience = () => {
                   <img
                     src={exp.image}
                     alt={exp.title}
-                    className="mb-6 rounded shadow-lg sm:w-45 w-30 hover:scale-105 transition-transform duration-300"
+                    className={
+                      exp.company === "Satvi Solutions"
+                        ? "mb-6 h-24 w-24 rounded-full bg-white p-1.5 object-contain shadow-md hover:scale-105 transition-transform duration-300"
+                        : "mb-6 rounded shadow-lg sm:w-45 w-30 hover:scale-105 transition-transform duration-300"
+                    }
                   />
                 </a>
               ) : (
                 <img
                   src={exp.image}
                   alt={exp.title}
-                  className="mb-6 rounded shadow-lg sm:w-50 w-44"
+                  className={
+                    exp.company === "Satvi Solutions"
+                      ? "mb-6 h-24 w-24 rounded-full bg-white p-1.5 object-contain shadow-md"
+                      : "mb-6 rounded shadow-lg sm:w-50 w-44"
+                  }
                 />
               )}
             </div>

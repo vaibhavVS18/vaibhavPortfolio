@@ -1,7 +1,7 @@
 import React from "react";
 import { RiReactjsLine, RiTailwindCssFill } from "react-icons/ri";
-import { TbBrandNextjs, TbBrandMongodb, TbTopologyStar3, TbBrain } from "react-icons/tb";
-import { FaNodeJs, FaJava, FaGitAlt, FaStar } from "react-icons/fa";
+import { TbBrandNextjs, TbBrandMongodb, TbTopologyStar3, TbBrain, TbPlugConnected } from "react-icons/tb";
+import { FaNodeJs, FaJava, FaGitAlt, FaStar, FaDatabase } from "react-icons/fa";
 import { VscAzure } from "react-icons/vsc";
 import {
   SiFirebase,
@@ -49,10 +49,13 @@ const Technology = () => {
     { name: "JavaScript", icon: <SiJavascript className="text-5xl md:text-7xl text-yellow-300" /> },
     { name: "TypeScript", icon: <SiTypescript className="text-5xl md:text-7xl text-blue-500" /> },
     { name: "Java", icon: <FaJava className="text-5xl md:text-7xl text-red-500" /> },
+    { name: "SQL", icon: <FaDatabase className="text-5xl md:text-7xl text-stone-300" /> },
 
     // Core specialization — AI / RAG + primary framework
     { name: "LLM Embeddings", icon: <TbBrain className="text-5xl md:text-7xl text-pink-400" /> },
     { name: "GraphRAG", icon: <TbTopologyStar3 className="text-5xl md:text-7xl text-violet-400" /> },
+    { name: "RAG", icon: <TbTopologyStar3 className="text-5xl md:text-7xl text-indigo-400" /> },
+    { name: "MCP", icon: <TbPlugConnected className="text-5xl md:text-7xl text-emerald-400" /> },
     { name: "Next.js", icon: <TbBrandNextjs className="text-5xl md:text-7xl text-white" /> },
     { name: "Neo4j", icon: <SiNeo4J className="text-5xl md:text-7xl text-sky-500" /> },
     { name: "OpenSearch", icon: <SiOpensearch className="text-5xl md:text-7xl text-cyan-400" /> },
@@ -92,6 +95,52 @@ const Technology = () => {
       >
         Skills & Technologies
       </motion.h2>
+
+      {/* Technical Skills */}
+      <div className="mb-18">
+        <h3 className="mb-8 text-center text-2xl md:text-3xl font-semibold">
+          Technical Skills
+        </h3>
+
+        <div className="mx-auto grid max-w-5xl gap-4 md:grid-cols-2">
+          {[
+            {
+              heading: "Languages",
+              skills: "C/C++ (DSA), SQL, Python, JavaScript, TypeScript",
+            },
+            {
+              heading: "Frameworks & Libraries",
+              skills: "Next.js, React.js, AI Agents, MCP, RAG, LLM Embeddings, FastAPI, Tailwind CSS",
+            },
+            {
+              heading: "Databases & Storage",
+              skills: "MongoDB, Neo4j, PostgreSQL, Redis, Cloudinary, OpenSearch",
+            },
+            {
+              heading: "Cloud & DevOps",
+              skills: "Git, GitHub, Vercel, Docker, AWS, Microsoft Azure",
+            },
+            {
+              heading: "APIs & Integrations",
+              skills: "REST APIs, Google OAuth, Firebase, Tesseract OCR, Pusher, WebSockets",
+            },
+            {
+              heading: "CS Fundamentals",
+              skills: "Data Structures & Algorithms, OOP, System Design, ML & Deep Learning, DBMS, OS",
+            },
+          ].map(({ heading, skills }) => (
+            <div
+              key={heading}
+              className="rounded-xl border border-white/10 bg-white/[0.03] px-5 py-4"
+            >
+              <h4 className="mb-2 text-sm md:text-base font-semibold text-blue-300">
+                {heading}
+              </h4>
+              <p className="text-sm leading-relaxed text-gray-300">{skills}</p>
+            </div>
+          ))}
+        </div>
+      </div>
 
       {/* DSA SECTION */}
       <div

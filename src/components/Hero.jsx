@@ -44,7 +44,7 @@ const Hero = () => {
         <div className="w-full lg:w-1/2">
           <div className="flex justify-center lg:p-8">
             <motion.div
-              className="relative bg-gradient-to-br from-black/20 to-[#291459]/30 backdrop-blur-md border border-white/50 rounded-3xl p-6 md:p-12 w-96 min-h-[500px] h-auto overflow-hidden flex flex-col items-center justify-center text-center"
+              className="relative bg-gradient-to-br from-black/20 to-[#291459]/30 backdrop-blur-md border border-white/50 rounded-3xl p-6 md:px-12 md:py-8 w-96 min-h-[500px] h-auto overflow-hidden flex flex-col items-center justify-center text-center"
               initial={{ scale: 0.8, opacity: 0, rotateY: -15 }}
               animate={{ scale: 1, opacity: 1, rotateY: 0 }}
               transition={{ duration: 1, delay: 0.5 }}
@@ -66,9 +66,9 @@ const Hero = () => {
               />
 
               <img
-                src="/profilePhoto.jpg"
+                src="/portfolio-image.jpg"
                 alt="Profile"
-                className="w-36 h-36 rounded-full border-3 border-white/40 mb-6 object-cover object-top shadow-2xl"
+                className="h-40 w-40 rounded-full mb-4 object-cover object-top shadow-2xl"
               />
 
               <h3 className="text-3xl font-bold text-white mb-3 tracking-tight">
@@ -76,7 +76,7 @@ const Hero = () => {
               </h3>
 
               <p className="text-white/80 text-base mb-4 font-medium">
-                SDE (FullStack Development) @SatviSolutions, @YesCity | Final Year Student @IIIT Una | Proficient in DSA (C++) | AI & RAG Systems
+                AI Engineer Intern @Aragen Life Sciences | Ex-SDE Intern @SatviSolutions | Final Year @IIIT Una | Agentic AI & RAG Systems | Full Stack | DSA (C++)
               </p>
 
               <p className="text-white/60 text-sm mb-6 leading-relaxed max-w-xs">
@@ -123,7 +123,7 @@ const Hero = () => {
                         text-center lg:text-left text-lg sm:text-xl md:text-2xl lg:text-3xl
                         tracking-tight text-transparent"
             >
-              SDE (FullStack Development) • AI / RAG Systems
+              AI Engineer • Agentic AI & RAG • Full-Stack Developer
             </motion.span>
 
             <motion.p
@@ -144,7 +144,7 @@ const Hero = () => {
 
             <motion.a
               variants={childVariants}
-              href="https://drive.google.com/file/d/1__NiMSOqF42goAtK0Aow6pvosa6qSZXJ/view?usp=drive_link"
+              href="https://drive.google.com/file/d/1hORtu_RIgzN_mxi5iIR4Bn514LIR-pDS/view?usp=sharing"
               target="_blank"
               rel="noopener noreferrer"
               className="bg-white rounded-full p-4 text-sm text-stone-800 mb-0 flex items-center gap-2"

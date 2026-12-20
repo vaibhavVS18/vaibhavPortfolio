@@ -1,14 +1,17 @@
 import codchatLogo from "../assets/projects/codchatLogo.png";
 import truesellerLogo from "../assets/projects/truesellerLogo.png";
 import justscanLogo from "../assets/projects/JustScanLogo1.png"
-import logo from "../assets/logo.png"
-import yesCityLogo from "../assets/projects/yesCityLogo.png"
 import yesLogo from "../assets/projects/yesLogo.png"
-import satviLogo from "../assets/projects/satvi.png"
+import satviLogo from "../assets/projects/satvi-symbol.png"
+import aragenLogo from "../assets/projects/aragen-logo.jpg"
 import fixMyLocalityLogo from "../assets/projects/fix_my_locality.png"
 
 // Hero section about you
-export const HERO_CONTENT = `I am Vaibhav Sharma, a Software Engineer & Full Stack Developer, also proficient in solving DSA problems in C++. I am currently working as an <span class="text-blue-200 tracking-tight font-medium">SDE (Full Stack) Intern at @Satvi Solutions</span>, building a new project called ClapScore with Hybrid GraphRAG pipelines, Next.js, PostgreSQL, and LLM embeddings. I have also worked at <span class="text-blue-200 tracking-tight font-medium">@YesCity as FullStack Developer & Tech Lead</span>, where I managed production builds and reviewed code contributions from other interns. I combine a strong algorithmic foundation in <span class="text-blue-200 tracking-tight font-medium">DSA (1500+ problems solved)</span> with a product-first mindset to build high-performance AI / RAG integrated web applications—from real-time collaboration platforms to smart GraphRAG-based LLM applications.`;
+export const HERO_CONTENT = `I am <span class="text-blue-200 tracking-tight font-medium">Vaibhav Sharma</span>, a final-year engineering student at IIIT Una and an <span class="text-blue-200 tracking-tight font-medium">AI Engineer Intern at Aragen Life Sciences</span>. I build intelligent, full-stack applications using agentic AI, RAG systems, and modern web technologies.
+
+Previously, I worked as an <span class="text-blue-200 tracking-tight font-medium">SDE Intern at Satvi Solutions</span>, developing a Hybrid GraphRAG platform with Next.js, FastAPI, Neo4j, PostgreSQL, and LLM embeddings. I also served as <span class="text-blue-200 tracking-tight font-medium">Full-Stack Developer and Tech Lead at YesCity</span>, leading production development and code reviews.
+
+With <span class="text-blue-200 tracking-tight font-medium">1500+ DSA problems solved in C++</span>, I bring strong problem-solving skills and a product-first mindset to building reliable, scalable AI-driven applications.`;
 
 //    //  work experiences 
 // export const EXPERIENCES = [
@@ -34,7 +37,7 @@ export const HERO_CONTENT = `I am Vaibhav Sharma, a Software Engineer & Full Sta
 //       "React",
 //       "Tailwind CSS"
 //     ],
-//     link: "https://yescity.in",
+//     link: "https://www.linkedin.com/company/yes-city-ltd/posts/",
 //     certificate: ""
 //   }
 // ];
@@ -44,8 +47,30 @@ export const HERO_CONTENT = `I am Vaibhav Sharma, a Software Engineer & Full Sta
 export const EXPERIENCES = [
 
   {
+    title: "Aragen Life Sciences – Agentic AI Retrosynthesis",
+    year: "Oct 2026 - Present",
+    image: aragenLogo,
+    role: "AI Engineer Intern",
+    company: "Aragen Life Sciences",
+    description: `• Developing an Agentic AI retrosynthesis application with human-in-the-loop workflows and contextual memory.
+• Using the MCP layer to wrap tools for AI agent-based chatbots, with RAG and query capabilities.
+• Training machine learning models for chemical synthesis using XGBoost, ensemble learning, and advanced algorithms.`,
+    technologies: [
+      "Agentic AI",
+      "MCP",
+      "RAG",
+      "LLMs",
+      "Python",
+      "XGBoost",
+      "Machine Learning"
+    ],
+    link: "https://www.aragen.com",
+    certificate: "",
+    offerLetter: ""
+  },
+  {
     title: "Satvi Solutions – (GraphRAG, LLM-based ClapScore for ratings & comparison)",
-    year: "Jan 2026 - Present (6+ months)",
+    year: "Jan 2026 - Sep 2026 (9 months)",
     image: satviLogo,
     role: "SDE (Full Stack Development) Intern",
     company: "Satvi Solutions",
@@ -98,7 +123,7 @@ export const EXPERIENCES = [
       "JWT",
       "Tailwind CSS"
     ],
-    link: "https://yescity.in", // update with actual URL if hosted
+    link: "https://www.linkedin.com/company/yes-city-ltd/posts/",
     certificate: "https://drive.google.com/file/d/1bYx8FIvP1ls3U2XDInoBc8UHlIb3Zbi-/view?usp=sharing"
   }
 
