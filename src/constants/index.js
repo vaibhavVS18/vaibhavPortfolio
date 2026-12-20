@@ -47,7 +47,7 @@ With <span class="text-blue-200 tracking-tight font-medium">1500+ DSA problems s
 export const EXPERIENCES = [
 
   {
-    title: "Aragen Life Sciences – Agentic AI Retrosynthesis",
+    title: "Aragen Life Sciences – AI Engineer",
     year: "Oct 2026 - Present",
     image: aragenLogo,
     role: "AI Engineer Intern",
@@ -69,7 +69,7 @@ export const EXPERIENCES = [
     offerLetter: ""
   },
   {
-    title: "Satvi Solutions – (GraphRAG, LLM-based ClapScore for ratings & comparison)",
+    title: "Satvi Solutions – SDE (Full Stack & AI Development) Intern",
     year: "Jan 2026 - Sep 2026 (9 months)",
     image: satviLogo,
     role: "SDE (Full Stack Development) Intern",
