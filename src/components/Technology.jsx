@@ -154,9 +154,9 @@ const Technology = () => {
         </div>
 
         <p className="max-w-3xl text-sm sm:text-base text-gray-400 mb-4">
-          • <span className="text-gray-200 font-medium">1500+ DSA Problems Solved in C++</span> across <span className="text-yellow-400 font-medium">LeetCode</span>, <span className="text-yellow-400 font-medium">CodeChef</span> & Coding Ninjas
-          <br />• <span className="text-gray-200 font-medium">2 <FaStar className="inline-block align-[-0.125em] text-yellow-400" /> Coder</span> on <span className="text-yellow-400 font-medium">CodeChef</span> Contests
-          <br />• <span className="text-gray-200 font-medium">Level 7 (200+ Problems Solved in 2024)</span> on <span className="text-yellow-400 font-medium">Coding Ninjas</span> Platform
+          • <span className="text-gray-200 font-medium">1500+ DSA Problems Solved in C++</span> across <span className="theme-leetcode-highlight text-yellow-400 font-medium">LeetCode</span>, <span className="theme-platform-name text-yellow-400 font-medium">CodeChef</span> & <span className="theme-platform-name">Coding Ninjas</span>
+          <br />• <span className="text-gray-200 font-medium">2 <FaStar className="inline-block align-[-0.125em] text-yellow-400" /> Coder</span> on <span className="theme-platform-name text-yellow-400 font-medium">CodeChef</span> Contests
+          <br />• <span className="text-gray-200 font-medium">Level 7 (200+ Problems Solved in 2024)</span> on <span className="theme-platform-name text-yellow-400 font-medium">Coding Ninjas</span> Platform
           <br />• Strong understanding of <span className="text-gray-200">Arrays, Linked Lists, Trees, Graphs, Dynamic Programming, and STL</span>
         </p>
 
