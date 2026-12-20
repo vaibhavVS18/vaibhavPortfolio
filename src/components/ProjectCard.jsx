@@ -5,7 +5,7 @@ import { FaGithub } from "react-icons/fa";
 // Shared project card — used by the home Projects section and the All Projects page
 const ProjectCard = ({ project }) => {
   return (
-    <div className="mb-5 flex flex-wrap lg:justify-center items-center p-4 shadow-lg hover:shadow-2xl transition-shadow duration-300 rounded-lg relative">
+    <div className="theme-card mb-5 flex flex-wrap lg:justify-center items-center p-4 shadow-lg hover:shadow-2xl transition-shadow duration-300 rounded-lg relative">
       {project.isGroup && (
         <div className="w-full flex items-center justify-center mb-6">
           <div className="h-[1px] bg-stone-600 w-16 md:w-56"></div>

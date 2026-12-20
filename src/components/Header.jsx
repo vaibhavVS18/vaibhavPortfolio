@@ -4,7 +4,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { FaGithub, FaInstagram, FaLinkedin } from "react-icons/fa";
 import { SiLeetcode } from "react-icons/si";
 import { MdEmail } from "react-icons/md";
-import { FiMenu, FiX } from "react-icons/fi";
+import { FiMenu, FiMoon, FiSun, FiX } from "react-icons/fi";
 import logo from "../assets/logo.png";
 // import { Link } from 'react-router-dom';
 
@@ -16,7 +16,7 @@ const NAV_LINKS = [
   { label: "Contact me", id: "contact" },
 ];
 
-const Header = () => {
+const Header = ({ theme, onToggleTheme }) => {
   const [menuOpen, setMenuOpen] = useState(false);
   const navRef = useRef(null);
   const navigate = useNavigate();
@@ -60,7 +60,7 @@ const Header = () => {
   };
 
   return (
-    <nav ref={navRef} className="fixed top-0 left-0 w-full max-h-20 z-50 border-b border-b-gray-800 [background:radial-gradient(125%_125%_at_50%_10%,#000_40%,#63e_100%)]/80 backdrop-blur-md shadow-sm flex items-center justify-between">
+    <nav ref={navRef} className="theme-nav fixed top-0 left-0 w-full max-h-20 z-50 border-b border-b-gray-800 [background:radial-gradient(125%_125%_at_50%_10%,#000_40%,#63e_100%)]/80 backdrop-blur-md shadow-sm flex items-center justify-between">
       {/* Logo */}
       <motion.div className="relative flex flex-shrink-0 items-center ml-2">
         <a
@@ -107,7 +107,7 @@ const Header = () => {
 
       {/* Right side: social icons + mobile menu toggle */}
       <div className="flex items-center">
-        <div className="m-4 flex items-center justify-center gap-4 text-2xl text-gray-300">
+        <div className="m-2 flex items-center justify-center gap-2 text-xl text-gray-300 sm:m-4 sm:gap-4 sm:text-2xl">
           <a
             href="mailto:vaibhav.iiituna1111@gmail.com"
             title="Email me"
@@ -152,6 +152,17 @@ const Header = () => {
           >
             <SiLeetcode />
           </a>
+
+          <button
+            type="button"
+            onClick={onToggleTheme}
+            aria-label={theme === "dark" ? "Switch to light mode" : "Switch to dark mode"}
+            aria-pressed={theme === "light"}
+            title={theme === "dark" ? "Switch to light mode" : "Switch to dark mode"}
+            className="theme-toggle rounded-full p-1.5 transition-all duration-300 hover:scale-110 hover:text-purple-400 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500 cursor-pointer"
+          >
+            {theme === "dark" ? <FiSun /> : <FiMoon />}
+          </button>
         </div>
 
         {/* Hamburger — small screens only */}
@@ -169,7 +180,7 @@ const Header = () => {
       <AnimatePresence>
         {menuOpen && (
           <motion.div
-            className="absolute top-full left-0 w-full lg:hidden border-b border-gray-800 bg-[#0b0616]/95 backdrop-blur-xl shadow-2xl"
+            className="theme-menu absolute top-full left-0 w-full lg:hidden border-b border-gray-800 bg-[#0b0616]/95 backdrop-blur-xl shadow-2xl"
             initial={{ opacity: 0, y: -12 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -12 }}

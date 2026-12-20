@@ -48,7 +48,7 @@ const Contact = () => {
                 <motion.form
                     ref={form}
                     onSubmit={sendEmail}
-                    className="p-8 rounded-2xl shadow-lg space-y-6" // Removed bg-gray-800/70 & backdrop-blur-md
+                    className="theme-form-card p-8 rounded-2xl shadow-lg space-y-6"
                     initial={{ opacity: 0, y: 30 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: false, amount: 0.3 }}
@@ -59,7 +59,7 @@ const Contact = () => {
                         name="user_name"
                         placeholder="Your Name"
                         required
-                        className="w-full p-4 rounded-lg border text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-cyan-500"
+                        className="theme-field w-full p-4 rounded-lg border text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-cyan-500"
                     />
 
                     <input
@@ -67,7 +67,7 @@ const Contact = () => {
                         name="user_email"
                         placeholder="Your Email"
                         required
-                        className="w-full p-4 rounded-lg border text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-cyan-500"
+                        className="theme-field w-full p-4 rounded-lg border text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-cyan-500"
                     />
 
                     <textarea
@@ -75,7 +75,7 @@ const Contact = () => {
                         rows="5"
                         placeholder="Your Message"
                         required
-                        className="w-full p-4 rounded-lg border text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-cyan-500"
+                        className="theme-field w-full p-4 rounded-lg border text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-cyan-500"
                     />
 
                     <motion.button
@@ -83,7 +83,7 @@ const Contact = () => {
                         disabled={isSending}
                         whileHover={isSending ? {} : { scale: 1.05, backgroundColor: "#3512b4ff" }}
                         whileTap={isSending ? {} : { scale: 0.95 }}
-                        className="w-full py-3 rounded-lg border text-white font-semibold transition-colors flex items-center justify-center gap-2 disabled:opacity-60 disabled:cursor-not-allowed"
+                        className="theme-submit w-full py-3 rounded-lg border text-white font-semibold transition-colors flex items-center justify-center gap-2 disabled:opacity-60 disabled:cursor-not-allowed"
                     >
                         {isSending ? (
                             <>
@@ -186,7 +186,7 @@ const StatusModal = ({ status, onClose }) => {
                         role="dialog"
                         aria-modal="true"
                         aria-labelledby="status-modal-title"
-                        className="relative w-full max-w-sm overflow-hidden rounded-2xl border border-white/20 bg-gradient-to-br from-[#0d0718] to-[#291459]/80 p-8 text-center shadow-2xl backdrop-blur-xl"
+                        className="theme-modal-panel relative w-full max-w-sm overflow-hidden rounded-2xl border border-white/20 bg-gradient-to-br from-[#0d0718] to-[#291459]/80 p-8 text-center shadow-2xl backdrop-blur-xl"
                         initial={{ scale: 0.9, y: 20, opacity: 0 }}
                         animate={{ scale: 1, y: 0, opacity: 1 }}
                         exit={{ scale: 0.95, y: 10, opacity: 0 }}

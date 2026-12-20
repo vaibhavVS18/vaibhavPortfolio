@@ -44,12 +44,12 @@ const Hero = () => {
         <div className="w-full lg:w-1/2">
           <div className="flex justify-center lg:p-8">
             <motion.div
-              className="relative bg-gradient-to-br from-black/20 to-[#291459]/30 backdrop-blur-md border border-white/50 rounded-3xl p-6 md:px-12 md:py-8 w-96 min-h-[500px] h-auto overflow-hidden flex flex-col items-center justify-center text-center"
+              className="theme-profile-card relative bg-gradient-to-br from-black/20 to-[#291459]/30 backdrop-blur-md border border-white/50 rounded-3xl p-6 md:px-12 md:py-8 w-96 min-h-[500px] h-auto overflow-hidden flex flex-col items-center justify-center text-center"
               initial={{ scale: 0.8, opacity: 0, rotateY: -15 }}
               animate={{ scale: 1, opacity: 1, rotateY: 0 }}
               transition={{ duration: 1, delay: 0.5 }}
             >
-              <div className="absolute inset-0 bg-gradient-to-br from-black/10 to-transparent rounded-3xl"></div>
+              <div className="theme-profile-overlay absolute inset-0 bg-gradient-to-br from-black/10 to-transparent rounded-3xl"></div>
 
               {/* Glass shine animation */}
               <motion.div
@@ -68,7 +68,7 @@ const Hero = () => {
               <img
                 src="/portfolio-image.jpg"
                 alt="Profile"
-                className="h-40 w-40 rounded-full mb-4 object-cover object-top shadow-2xl"
+                className="theme-profile-image h-40 w-40 rounded-full mb-4 object-cover object-top shadow-2xl"
               />
 
               <h3 className="text-3xl font-bold text-white mb-3 tracking-tight">
@@ -90,7 +90,7 @@ const Hero = () => {
                 rel="noopener noreferrer"
                 className="z-10"
               >
-                <button className="relative z-10 flex items-center gap-2 px-8 py-2.5 bg-white/20 hover:bg-white/30 border border-white/30 text-white rounded-lg text-sm font-medium transition-all duration-300 hover:scale-105 shadow-lg cursor-pointer">
+                <button                 className="theme-glass-button relative z-10 flex items-center gap-2 px-8 py-2.5 bg-white/20 hover:bg-white/30 border border-white/30 text-white rounded-lg text-sm font-medium transition-all duration-300 hover:scale-105 shadow-lg cursor-pointer">
                   <span className="relative inline-flex">
                     {/* White fill behind the icon so the knocked-out "in" reads white */}
                     <span className="pointer-events-none absolute inset-[7%] rounded-[15%] bg-white" />
@@ -119,11 +119,11 @@ const Hero = () => {
             </motion.h1>
             <motion.span
               variants={childVariants}
-              className="bg-gradient-to-r from-blue-400 via-indigo-500 to-purple-500 bg-clip-text
+              className="theme-hero-subtitle bg-gradient-to-r from-blue-400 via-indigo-500 to-purple-500 bg-clip-text
                         text-center lg:text-left text-lg sm:text-xl md:text-2xl lg:text-3xl
                         tracking-tight text-transparent"
             >
-              AI Engineer • Agentic AI & RAG • Full-Stack Developer
+              AI & Software Engineer • Agentic AI & RAG • Full-Stack Development
             </motion.span>
 
             <motion.p
@@ -147,7 +147,7 @@ const Hero = () => {
               href="https://drive.google.com/file/d/1hORtu_RIgzN_mxi5iIR4Bn514LIR-pDS/view?usp=sharing"
               target="_blank"
               rel="noopener noreferrer"
-              className="bg-white rounded-full p-4 text-sm text-stone-800 mb-0 flex items-center gap-2"
+              className="theme-resume-link bg-white rounded-full p-4 text-sm text-stone-800 mb-0 flex items-center gap-2"
             >
               <FiExternalLink />
               See my Resume

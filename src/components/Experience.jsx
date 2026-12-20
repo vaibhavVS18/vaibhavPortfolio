@@ -20,7 +20,7 @@ const Experience = () => {
         {EXPERIENCES.map((exp, index) => (
           <div
             key={index}
-            className="mb-5 flex flex-wrap lg:justify-center items-center p-4 shadow-lg hover:shadow-2xl transition-shadow duration-300 rounded-lg"
+            className="theme-card mb-5 flex flex-wrap lg:justify-center items-center p-4 shadow-lg hover:shadow-2xl transition-shadow duration-300 rounded-lg"
           >
             {/* Experience Image */}
             <div className="w-full lg:w-1/4 flex justify-center">
