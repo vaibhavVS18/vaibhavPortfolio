@@ -134,7 +134,7 @@ const Header = ({ theme, onToggleTheme }) => {
             title="Github"
             target="_blank"
             aria-label="Github"
-            className="transition-all duration-300 hover:scale-110 hover:text-white"
+            className="theme-github transition-all duration-300 hover:scale-110 hover:text-white"
           >
             <FaGithub />
           </a>

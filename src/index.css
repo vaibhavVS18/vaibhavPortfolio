@@ -151,3 +151,7 @@
     color: #4338ca;
 }
 
+.theme-root[data-theme="light"] .theme-github:hover {
+    color: #0f172a !important;
+}
+
